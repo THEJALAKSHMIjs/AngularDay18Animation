@@ -1,0 +1,18 @@
+<h2>Task 3: Side Panel Animation</h2>
+
+<button (click)="openPanel()">Open Panel</button>
+
+@if (isPanelVisible) {
+  <div class="side-panel" @sidePanelAnimation>
+    
+    <div class="panel-header">
+      <h3>Side Panel</h3>
+      <button class="close-btn" (click)="closePanel()">✖</button>
+    </div>
+
+    <p>
+      Hy!!!!!!  How Are You ???
+    </p>
+
+  </div>
+}

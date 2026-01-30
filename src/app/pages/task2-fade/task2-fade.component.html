@@ -1,0 +1,11 @@
+<h2>Task 2: Fade In & Fade Out Paragraph </h2>
+
+<button (click)="toggleParagraph()">
+  {{ showParagraph ? 'Hide' : 'Show' }} Paragraph
+</button>
+
+@if (showParagraph) {
+  <p @fadeAnimation>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, quod! Quasi, ratione molestias velit inventore veniam a rem explicabo placeat obcaecati nesciunt totam nemo earum adipisci minus hic ipsum dolor?
+  </p>
+}
